@@ -19,7 +19,7 @@ Each one opens in your browser. No account needed.
 </tr>
 <tr>
 <td valign="top"><a href="https://jamarandrade-demos.netlify.app/cpu"><img src="images/cpu.jpg" alt="CPU Scheduler"></a><br><b><a href="https://jamarandrade-demos.netlify.app/cpu">CPU Scheduler</a></b><br>Eight programs race for one processor. <a href="https://github.com/NocturnalProgrammerJay/CPU-Scheduler">See the code</a></td>
-<td valign="top"><a href="https://jamarandrade-demos.netlify.app/nozama"><img src="images/nozama.jpg" alt="Nozama"></a><br><b><a href="https://jamarandrade-demos.netlify.app/nozama">Nozama</a></b><br>A shop with a buyer side and a seller side. <a href="https://github.com/NocturnalProgrammerJay/Nomaza">See the code</a></td>
+<td valign="top"><a href="https://jamarandrade-demos.netlify.app/nozama"><img src="images/nozama.jpg" alt="Nozama"></a><br><b><a href="https://jamarandrade-demos.netlify.app/nozama">Nozama</a></b><br>A shop with a buyer side and a seller side. <a href="https://github.com/NocturnalProgrammerJay/Nozama">See the code</a></td>
 </tr>
 </table>
 
