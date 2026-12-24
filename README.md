@@ -14,8 +14,8 @@ Each one opens in your browser. No account needed.
 <td width="50%" valign="top"><a href="https://jamarandrade.netlify.app/planner"><img src="images/planner.jpg" alt="Day Maestro"></a><br><b><a href="https://jamarandrade.netlify.app/planner">Day Maestro</a></b><br>Tell it your city and mood, and a team of agents plans your day.</td>
 </tr>
 <tr>
-<td valign="top"><a href="https://jamarandrade-demos.netlify.app/trials"><img src="images/trials.jpg" alt="Clinical Trial Matching"></a><br><b><a href="https://jamarandrade-demos.netlify.app/trials">Clinical Trial Matching</a></b><br>Describe a patient and find studies they may qualify for.</td>
-<td valign="top"><a href="https://jamarandrade-demos.netlify.app/firstaid"><img src="images/firstaid.jpg" alt="First-Aid Chatbot"></a><br><b><a href="https://jamarandrade-demos.netlify.app/firstaid">First-Aid Chatbot</a></b><br>Ask a first-aid question out loud. The original won a Senior Project Award.</td>
+<td valign="top"><a href="https://jamarandrade-demos.netlify.app/trials"><img src="images/trials.jpg" alt="Clinical Trial Matching"></a><br><b><a href="https://jamarandrade-demos.netlify.app/trials">Clinical Trial Matching</a></b><br>Describe a patient and find studies they may qualify for. <a href="https://github.com/NocturnalProgrammerJay/browser-ai-demos">See the code</a></td>
+<td valign="top"><a href="https://jamarandrade-demos.netlify.app/firstaid"><img src="images/firstaid.jpg" alt="First-Aid Chatbot"></a><br><b><a href="https://jamarandrade-demos.netlify.app/firstaid">First-Aid Chatbot</a></b><br>Ask a first-aid question out loud. The original won a Senior Project Award. <a href="https://github.com/NocturnalProgrammerJay/browser-ai-demos">See the code</a></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://jamarandrade-demos.netlify.app/cpu"><img src="images/cpu.jpg" alt="CPU Scheduler"></a><br><b><a href="https://jamarandrade-demos.netlify.app/cpu">CPU Scheduler</a></b><br>Eight programs race for one processor. <a href="https://github.com/NocturnalProgrammerJay/CPU-Scheduler">See the code</a></td>
